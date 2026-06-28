@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coolers Gym - Your Ultimate Fitness Destination</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon" href="https://img.icons8.com/?size=100&id=blFGPjlBBh9m&format=png&color=FFFFFF" type="image/x-icon">
+</head>
+
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <img src="https://img.icons8.com/?size=100&id=blFGPjlBBh9m&format=png&color=FFFFFF" 
+                     alt="Coolers Gym Logo" class="logo-img">
+                <h1><a href="index.html">COOLERS GYM</a></h1>
+            </div>
+
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero-section" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    BE YOUR <span class="hero-highlight">BEST</span>
+                </h1>
+                <p class="hero-subtitle">Transform Your Body, Transform Your Life</p>
+                <button class="btn btn-primary" onclick="scrollToSection('register')">JOIN TODAY</button>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="about">
+            <div class="section-container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>About Our Fit Family</h2>
+                        <p>Coolers Gym was founded in 2001 by a husband and wife team, Vihaan and Aditi Kumar. 
+                           Since then, we have expanded to over 115 locations nationwide, dedicated to providing 
+                           the best fitness experience for everyone!</p>
+                        <a href="#" class="btn btn-secondary">Learn More</a>
+                    </div>
+                    <div class="about-images">
+                        <div class="about-image-wrapper image-1">
+                            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop" 
+                                 alt="Gym equipment and training">
+                        </div>
+                        <div class="about-image-wrapper image-2">
+                            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=300&fit=crop" 
+                                 alt="Personal training session">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="services-section" id="services">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>What We Offer</h2>
+                    <p>We're committed to bringing you the best workout experience with modern equipment and expert trainers.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h3>Strength Training</h3>
+                        <p>State-of-the-art equipment for all your strength goals</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Cardio Zone</h3>
+                        <p>Advanced cardio machines and group fitness classes</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-person"></i>
+                        </div>
+                        <h3>Yoga & Flexibility</h3>
+                        <p>Expert instructors for yoga and mobility training</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS SECTION -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Success Stories</h2>
+                    <p>See the transformations of our amazing members</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop" 
+                             alt="Sanil Singh">
+                        <div class="testimonial-text">
+                            <p>"Coolers Gym completely changed my fitness journey. The trainers are incredibly supportive 
+                               and the facilities are top-notch. Highly recommended!"</p>
+                            <h4>Sanil Singh</h4>
+                            <span class="testimonial-meta">31 years old • 6 months transformation</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop" 
+                             alt="Priya Sharma">
+                        <div class="testimonial-text">
+                            <p>"The community at Coolers Gym is wonderful. Everyone is supportive and motivating. 
+                               I've achieved my fitness goals here!"</p>
+                            <h4>Priya Sharma</h4>
+                            <span class="testimonial-meta">28 years old • 4 months transformation</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop" 
+                             alt="Arjun Patel">
+                        <div class="testimonial-text">
+                            <p>"Best decision ever! The equipment is modern, classes are varied, and the staff is always 
+                               ready to help. Worth every penny!"</p>
+                            <h4>Arjun Patel</h4>
+                            <span class="testimonial-meta">35 years old • 8 months transformation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRAINING PROGRAMS SECTION -->
+        <section class="programs-section" id="programs">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Training Programs</h2>
+                    <p>Choose the perfect program for your fitness goals</p>
+                </div>
+                <div class="programs-grid">
+                    <div class="program-card">
+                        <div class="program-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h3>Beginner</h3>
+                        <p class="program-price">$29<span>/month</span></p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> Access to all equipment</li>
+                            <li><i class="fas fa-check"></i> Group classes</li>
+                            <li><i class="fas fa-check"></i> Mobile app access</li>
+                            <li><i class="fas fa-times"></i> Personal trainer</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="scrollToSection('register')">Get Started</button>
+                    </div>
+                    
+                    <div class="program-card featured">
+                        <div class="program-badge">Popular</div>
+                        <div class="program-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h3>Professional</h3>
+                        <p class="program-price">$59<span>/month</span></p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> Access to all equipment</li>
+                            <li><i class="fas fa-check"></i> Group classes</li>
+                            <li><i class="fas fa-check"></i> Personal trainer (2x/week)</li>
+                            <li><i class="fas fa-check"></i> Nutrition guide</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="scrollToSection('register')">Get Started</button>
+                    </div>
+                    
+                    <div class="program-card">
+                        <div class="program-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3>Elite</h3>
+                        <p class="program-price">$99<span>/month</span></p>
+                        <ul class="program-features">
+                            <li><i class="fas fa-check"></i> VIP access all hours</li>
+                            <li><i class="fas fa-check"></i> Personal trainer (5x/week)</li>
+                            <li><i class="fas fa-check"></i> Nutrition & meal plans</li>
+                            <li><i class="fas fa-check"></i> Priority support</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="scrollToSection('register')">Get Started</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="faq-section" id="faq">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Find answers to common questions about our gym</p>
+                </div>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What are the membership options?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We offer three membership tiers: Beginner ($29/month), Professional ($59/month), and Elite ($99/month). Each comes with different benefits including equipment access, classes, and personal training sessions.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Do you offer trial sessions?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! We offer a free trial session for all new members. This gives you the chance to experience our facilities, meet our trainers, and see if Coolers Gym is right for you.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What classes are available?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We offer a wide variety of classes including yoga, pilates, spin, HIIT training, boxing, and strength training. Classes are available throughout the day to fit your schedule.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Can I cancel my membership anytime?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely! You can cancel your membership anytime without penalties. We're confident you'll love your experience at Coolers Gym, but we respect your choice.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Do you have personal trainers?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! Our certified personal trainers are available for sessions. They can create customized workout plans based on your fitness goals and level.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What's your cancellation policy?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We offer a flexible cancellation policy with no lock-in contracts. You can cancel anytime with a simple notice. We also offer a 30-day money-back guarantee if you're not satisfied.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REGISTRATION SECTION -->
+        <section class="registration-section" id="register">
+            <div class="section-container">
+                <div class="registration-content">
+                    <div class="registration-text">
+                        <h2>Join Our Fitness Community</h2>
+                        <p>Start your fitness journey today. It only takes a few minutes to register!</p>
+                        <div class="registration-benefits">
+                            <div class="benefit">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Free trial session included</span>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Personalized fitness assessment</span>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Access to exclusive member events</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="registration-form" id="registrationForm" novalidate>
+                        <div style="color: rgba(255,255,255,0.6); font-size: 12px; margin-bottom: 20px; text-align: center;">
+                            <i class="fas fa-info-circle"></i> Fields marked with <span style="color: #ff6b6b; font-weight: bold;">*</span> are required
+                        </div>
+
+                        <div class="form-group">
+                            <label for="fullName">Full Name <span style="color: #ff6b6b;">*</span></label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address <span style="color: #ff6b6b;">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number <span style="color: #ff6b6b;">*</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="+92-300-123-4567" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">Address</label>
+                            <input type="text" id="address" name="address" placeholder="House/Street, Area, City">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="membership">Membership Plan <span style="color: #ff6b6b;">*</span></label>
+                            <select id="membership" name="membership" required>
+                                <option value="">-- Select a Plan --</option>
+                                <option value="Beginner - $29/month">Beginner - $29/month</option>
+                                <option value="Professional - $59/month">Professional - $59/month</option>
+                                <option value="Elite - $99/month">Elite - $99/month</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Questions or Goals</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your fitness goals..." rows="4"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large" id="submitBtn">
+                            <i class="fas fa-check"></i> Register Now
+                        </button>
+
+                        <p class="form-note">
+                            <i class="fas fa-lock"></i> Your information is secure and confidential
+                        </p>
+
+                        <div id="successMessage" style="display: none; margin-top: 20px; padding: 20px; background: rgba(40, 167, 69, 0.2); border: 2px solid #28a745; border-radius: 8px; color: #28a745; text-align: center;">
+                            <i class="fas fa-check-circle" style="font-size: 30px; margin-bottom: 10px; display: block;"></i>
+                            <h3>✓ Registration Successful!</h3>
+                            <p id="successText" style="margin-top: 10px; color: rgba(255,255,255,0.9);"></p>
+                        </div>
+                    </form>
+                    <div id="message"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOCATION SECTION -->
+        <section class="location-section" id="location">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Visit Us Today</h2>
+                    <p>Find our gym location and get directions</p>
+                </div>
+                <div class="location-content">
+                    <div class="location-info">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-text">
+                                <h3>Main Location</h3>
+                                <p>123 Fitness Street<br>Peshawar, KPK <br>Pakistan</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-text">
+                                <h3>Working Hours</h3>
+                                <p>Monday - Friday: 6 AM - 10 PM<br>Saturday - Sunday: 8 AM - 8 PM<br>Holidays: 10 AM - 6 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="info-text">
+                                <h3>Contact</h3>
+                                <p><a href="tel:+923060095926">+92-306-009-5926</a><br><a href="mailto:aayanatif.work@gmail.com">aayanatif.work@gmail.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="location-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3618.8469839395477!2d67.0099!3d24.8607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e06bbd4efc5%3A0x562c06411bd60f10!2sKarachi%2C%20Sindh%2C%20Pakistan!5e0!3m2!1sen!2s!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION SECTION -->
+        <section class="cta-section" id="contact">
+            <div class="cta-overlay"></div>
+            <div class="cta-content">
+                <h2>Ready to Start Your Journey?</h2>
+                <p>Join thousands of members achieving their fitness goals</p>
+                <button class="btn btn-primary btn-large" onclick="scrollToSection('register')">GET YOUR FREE TRIAL</button>
+            </div>
+
+            <div class="contact-footer">
+                <div class="contact-item">
+                    <h4><i class="fas fa-map-marker-alt"></i> Mailing Address</h4>
+                    <p>123 Anywhere St., Any City, ST 12345</p>
+                </div>
+                <div class="contact-item">
+                    <h4><i class="fas fa-envelope"></i> Email Address</h4>
+                    <p><a href="aayanatif.work@gmail.com">aayanatif.work@gmail.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <h4><i class="fas fa-phone"></i> Phone Number</h4>
+                    <p><a href="tel:+923060095926" >+92-306-009-5926</a></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Coolers Gym. | All rights reserved. | Developed By <a href="mailto:aayanatif.work@gmail.com">Aayan Studio's</a> </p>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+document.getElementById("registrationForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+
+    document.getElementById("message").innerHTML = `
+        <div style="color:green;">✅ Form submitted successfully!</div>
+        <a href="https://wa.me/923060095926?text=${encodeURIComponent(
+            `Gym Registration\n\nName: ${name}\nPhone: ${phone}`
+        )}" target="_blank">
+            <button type="button">Confirm via WhatsApp</button>
+        </a>
+    `;
+});
+</script>
+</body>
+</body>
+
+</html>
